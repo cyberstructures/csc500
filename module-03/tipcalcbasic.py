@@ -10,7 +10,7 @@ def get_money(prompt):
     while True:
         raw = input(prompt).strip().lstrip("$")
         if not raw.replace(".", "", 1).isdigit():
-            print("Please enter a dollar amount using digits, like 12.50.")
+            print("Please enter a valid USD amount. Such as 42.42.")
             continue
         try:
             amount = float(raw)
